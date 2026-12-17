@@ -1,0 +1,8 @@
+data/
+api_key.txt
+.streamlit/secrets.toml
+__pycache__/
+*.pyc
+.env
+whitepaper/
+*.pdf
